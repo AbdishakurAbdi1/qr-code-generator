@@ -11,4 +11,4 @@ pip install -r requirements.txt
 python app.py
 ```
 
-### Er deployet med PythonAnywhere og siden er live på [qrstudio.pythonanywhere.com](https://qrstudio.pythonanywhere.com).
+### Siden er live på [qrstudio.abdishakur.no](http://qrstudio.abdishakur.no).

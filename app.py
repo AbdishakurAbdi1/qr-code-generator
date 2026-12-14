@@ -6,7 +6,7 @@ import qrcode.constants
 from urllib.parse import urlsplit
 from flask import Flask, abort, render_template, request, send_file
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder='public/static')
 
 MAX_DATA_LENGTH = 20
 
